@@ -1,0 +1,2030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dzimbahwe Safaris | Authentic Zimbabwe Holidays for UK Travellers</title>
+    <meta name="description" content="Experience the real Zimbabwe through all-inclusive holiday packages. Victoria Falls, Hwange safaris, Lake Kariba & more. Curated by a local, designed for British travellers.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --charcoal: #1B1B1B;
+            --deep-green: #1E3A1A;
+            --safari-green: #3D6B35;
+            --warm-gold: #C8956C;
+            --bright-gold: #D4A76A;
+            --burnt-orange: #C4622D;
+            --cream: #F5EFE6;
+            --warm-white: #FAF7F2;
+            --sand: #E8DFD0;
+            --text-dark: #2A2A2A;
+            --text-light: #F5EFE6;
+            --text-muted: #8A7E72;
+            --overlay-dark: rgba(20, 18, 15, 0.65);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text-dark);
+            background: var(--warm-white);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ========== UTILITY ========== */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-label {
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--warm-gold);
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            line-height: 1.15;
+            color: var(--charcoal);
+            margin-bottom: 1.2rem;
+        }
+
+        .section-subtitle {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--text-muted);
+            max-width: 600px;
+        }
+
+        /* ========== PRELOADER ========== */
+        #preloader {
+            position: fixed;
+            inset: 0;
+            background: var(--charcoal);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+        #preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        #preloader .loader-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--warm-gold);
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+        #preloader .loader-sub {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-top: 1rem;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 1; }
+        }
+
+        /* ========== NAV ========== */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1.5rem 2.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: all 0.4s ease;
+        }
+        nav.scrolled {
+            background: rgba(27, 27, 27, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 1rem 2.5rem;
+            box-shadow: 0 2px 40px rgba(0,0,0,0.15);
+        }
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.6rem;
+            color: var(--cream);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+        }
+        .nav-logo span {
+            color: var(--warm-gold);
+        }
+        .nav-links {
+            display: flex;
+            gap: 2.2rem;
+            align-items: center;
+            list-style: none;
+        }
+        .nav-links a {
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 500;
+            font-size: 0.85rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: rgba(245, 239, 230, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: var(--warm-gold);
+            transition: width 0.3s ease;
+        }
+        .nav-links a:hover { color: var(--cream); }
+        .nav-links a:hover::after { width: 100%; }
+
+        .nav-cta {
+            background: var(--warm-gold) !important;
+            color: var(--charcoal) !important;
+            padding: 0.65rem 1.6rem !important;
+            border-radius: 4px;
+            font-weight: 600 !important;
+            letter-spacing: 0.05em !important;
+            transition: background 0.3s ease, transform 0.2s ease !important;
+        }
+        .nav-cta:hover {
+            background: var(--bright-gold) !important;
+            transform: translateY(-1px);
+        }
+        .nav-cta::after { display: none !important; }
+
+        /* Mobile menu */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        .hamburger span {
+            width: 28px;
+            height: 2px;
+            background: var(--cream);
+            transition: all 0.3s ease;
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 700px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(135deg, rgba(30, 58, 26, 0.4) 0%, rgba(20, 15, 10, 0.6) 50%, rgba(196, 98, 45, 0.3) 100%),
+                linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, transparent 30%, transparent 60%, rgba(0,0,0,0.5) 100%),
+                url('https://images.unsplash.com/photo-1546587348-d12660c30c50?w=1920&q=80') center/cover no-repeat;
+            transform: scale(1.05);
+            animation: heroZoom 20s ease-in-out infinite alternate;
+        }
+        @keyframes heroZoom {
+            from { transform: scale(1.05); }
+            to { transform: scale(1.12); }
+        }
+
+        /* Grain overlay */
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 780px;
+            padding-left: 5%;
+        }
+        .hero-tag {
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.35em;
+            text-transform: uppercase;
+            color: var(--warm-gold);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeUp 1s ease 0.5s forwards;
+        }
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: clamp(2.8rem, 6vw, 5rem);
+            line-height: 1.05;
+            color: var(--cream);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeUp 1s ease 0.7s forwards;
+        }
+        .hero h1 em {
+            font-style: italic;
+            color: var(--warm-gold);
+        }
+        .hero-desc {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: rgba(245, 239, 230, 0.85);
+            max-width: 540px;
+            margin-bottom: 2.5rem;
+            opacity: 0;
+            animation: fadeUp 1s ease 0.9s forwards;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeUp 1s ease 1.1s forwards;
+        }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--warm-gold);
+            color: var(--charcoal);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 1rem 2.2rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: var(--bright-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(200, 149, 108, 0.35);
+        }
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: transparent;
+            color: var(--cream);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 500;
+            font-size: 0.9rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 1rem 2.2rem;
+            border: 1.5px solid rgba(245, 239, 230, 0.4);
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .btn-outline:hover {
+            border-color: var(--cream);
+            background: rgba(245, 239, 230, 0.08);
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Hero scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            opacity: 0;
+            animation: fadeUp 1s ease 1.5s forwards;
+        }
+        .scroll-indicator span {
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: rgba(245, 239, 230, 0.5);
+        }
+        .scroll-line {
+            width: 1px;
+            height: 40px;
+            background: linear-gradient(to bottom, var(--warm-gold), transparent);
+            animation: scrollPulse 2s ease-in-out infinite;
+        }
+        @keyframes scrollPulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        /* ========== TRUST BAR ========== */
+        .trust-bar {
+            background: var(--charcoal);
+            padding: 1.8rem 0;
+            border-bottom: 1px solid rgba(200, 149, 108, 0.15);
+        }
+        .trust-bar .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2.5rem;
+        }
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            color: rgba(245, 239, 230, 0.7);
+            font-size: 0.85rem;
+            letter-spacing: 0.03em;
+        }
+        .trust-item svg {
+            width: 20px;
+            height: 20px;
+            color: var(--warm-gold);
+            flex-shrink: 0;
+        }
+
+        /* ========== WHY ZIMBABWE ========== */
+        .why-section {
+            padding: 7rem 0;
+            background: var(--warm-white);
+        }
+        .why-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .why-header .section-subtitle {
+            margin: 0 auto;
+        }
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .why-card {
+            background: white;
+            border-radius: 8px;
+            padding: 2.5rem 2rem;
+            border: 1px solid rgba(200, 149, 108, 0.12);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .why-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--warm-gold), var(--burnt-orange));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+            transform-origin: left;
+        }
+        .why-card:hover::before { transform: scaleX(1); }
+        .why-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+        }
+        .why-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--deep-green), var(--safari-green));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+        .why-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--charcoal);
+            margin-bottom: 0.8rem;
+        }
+        .why-card p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: var(--text-muted);
+        }
+
+        /* ========== DESTINATIONS ========== */
+        .destinations {
+            padding: 7rem 0;
+            background: var(--cream);
+        }
+        .dest-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 3.5rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .dest-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-auto-rows: 320px;
+            gap: 1.2rem;
+        }
+        .dest-card {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .dest-card:nth-child(1) { grid-column: span 7; }
+        .dest-card:nth-child(2) { grid-column: span 5; }
+        .dest-card:nth-child(3) { grid-column: span 4; }
+        .dest-card:nth-child(4) { grid-column: span 4; }
+        .dest-card:nth-child(5) { grid-column: span 4; }
+
+        .dest-bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.8s ease;
+        }
+        .dest-card:hover .dest-bg { transform: scale(1.08); }
+
+        .dest-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(20, 15, 10, 0.85) 0%, rgba(20, 15, 10, 0.2) 50%, transparent 100%);
+            transition: background 0.4s ease;
+        }
+        .dest-card:hover .dest-overlay {
+            background: linear-gradient(to top, rgba(20, 15, 10, 0.9) 0%, rgba(20, 15, 10, 0.3) 60%, rgba(20, 15, 10, 0.1) 100%);
+        }
+
+        .dest-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 2rem;
+            z-index: 2;
+        }
+        .dest-tag {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--warm-gold);
+            margin-bottom: 0.5rem;
+        }
+        .dest-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--cream);
+            margin-bottom: 0.4rem;
+        }
+        .dest-info p {
+            font-size: 0.85rem;
+            color: rgba(245, 239, 230, 0.7);
+            line-height: 1.5;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease, opacity 0.4s ease;
+            opacity: 0;
+        }
+        .dest-card:hover .dest-info p {
+            max-height: 100px;
+            opacity: 1;
+        }
+
+        /* ========== EXPERIENCES ========== */
+        .experiences {
+            padding: 7rem 0;
+            background: var(--warm-white);
+        }
+        .exp-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .exp-header .section-subtitle { margin: 0 auto; }
+
+        .exp-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .exp-card {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 380px;
+            cursor: pointer;
+        }
+        .exp-card .exp-bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.8s ease;
+        }
+        .exp-card:hover .exp-bg { transform: scale(1.06); }
+        .exp-card .exp-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(20, 15, 10, 0.9) 0%, rgba(20, 15, 10, 0.1) 60%);
+        }
+        .exp-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 2rem;
+            z-index: 2;
+        }
+        .exp-content .exp-tag {
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--warm-gold);
+            margin-bottom: 0.4rem;
+        }
+        .exp-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--cream);
+            margin-bottom: 0.5rem;
+        }
+        .exp-content p {
+            font-size: 0.85rem;
+            color: rgba(245, 239, 230, 0.7);
+            line-height: 1.5;
+        }
+        .exp-price {
+            display: inline-block;
+            margin-top: 0.8rem;
+            font-weight: 600;
+            color: var(--warm-gold);
+            font-size: 0.9rem;
+        }
+
+        /* ========== PACKAGES ========== */
+        .packages {
+            padding: 7rem 0;
+            background: var(--deep-green);
+            position: relative;
+            overflow: hidden;
+        }
+        .packages::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(200, 149, 108, 0.08) 0%, transparent 70%);
+        }
+        .packages .section-label { color: var(--warm-gold); }
+        .packages .section-title { color: var(--cream); }
+        .packages .section-subtitle { color: rgba(245, 239, 230, 0.6); }
+        .pkg-header {
+            text-align: center;
+            margin-bottom: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+        .pkg-header .section-subtitle { margin: 0 auto; }
+
+        .pkg-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        .pkg-card {
+            background: rgba(245, 239, 230, 0.05);
+            border: 1px solid rgba(200, 149, 108, 0.2);
+            border-radius: 10px;
+            padding: 2.5rem 2rem;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+        .pkg-card.featured {
+            background: rgba(200, 149, 108, 0.1);
+            border-color: var(--warm-gold);
+        }
+        .pkg-card.featured::before {
+            content: 'MOST POPULAR';
+            position: absolute;
+            top: -12px;
+            right: 24px;
+            background: var(--warm-gold);
+            color: var(--charcoal);
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+        }
+        .pkg-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            border-color: var(--warm-gold);
+        }
+        .pkg-duration {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--warm-gold);
+            margin-bottom: 0.8rem;
+        }
+        .pkg-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.6rem;
+            color: var(--cream);
+            margin-bottom: 0.6rem;
+        }
+        .pkg-card .pkg-desc {
+            font-size: 0.9rem;
+            color: rgba(245, 239, 230, 0.6);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        .pkg-includes {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        .pkg-includes li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            font-size: 0.88rem;
+            color: rgba(245, 239, 230, 0.75);
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(200, 149, 108, 0.08);
+        }
+        .pkg-includes li svg {
+            width: 16px;
+            height: 16px;
+            color: var(--warm-gold);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .pkg-price {
+            display: flex;
+            align-items: baseline;
+            gap: 0.4rem;
+            margin-bottom: 1.5rem;
+        }
+        .pkg-price .from {
+            font-size: 0.8rem;
+            color: rgba(245, 239, 230, 0.5);
+        }
+        .pkg-price .amount {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 2.4rem;
+            color: var(--warm-gold);
+        }
+        .pkg-price .per {
+            font-size: 0.85rem;
+            color: rgba(245, 239, 230, 0.5);
+        }
+        .pkg-btn {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            text-align: center;
+            background: var(--warm-gold);
+            color: var(--charcoal);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .pkg-btn:hover {
+            background: var(--bright-gold);
+            transform: translateY(-2px);
+        }
+        .pkg-card:not(.featured) .pkg-btn {
+            background: transparent;
+            border: 1.5px solid var(--warm-gold);
+            color: var(--warm-gold);
+        }
+        .pkg-card:not(.featured) .pkg-btn:hover {
+            background: var(--warm-gold);
+            color: var(--charcoal);
+        }
+
+        /* ========== ABOUT / STORY ========== */
+        .story {
+            padding: 7rem 0;
+            background: var(--warm-white);
+        }
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+        .story-image {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            aspect-ratio: 4/5;
+        }
+        .story-image-bg {
+            width: 100%;
+            height: 100%;
+            background:
+                linear-gradient(to bottom, transparent 60%, rgba(30, 58, 26, 0.3)),
+                url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=800&q=80') center/cover no-repeat;
+        }
+        .story-image-accent {
+            position: absolute;
+            bottom: -15px;
+            right: -15px;
+            width: 180px;
+            height: 180px;
+            border: 3px solid var(--warm-gold);
+            border-radius: 8px;
+            z-index: -1;
+        }
+        .story-text .section-title {
+            margin-bottom: 1.5rem;
+        }
+        .story-text p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 1.2rem;
+        }
+        .story-text blockquote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: var(--deep-green);
+            border-left: 3px solid var(--warm-gold);
+            padding-left: 1.5rem;
+            margin: 2rem 0;
+            line-height: 1.6;
+        }
+        .story-stats {
+            display: flex;
+            gap: 2.5rem;
+            margin-top: 2.5rem;
+        }
+        .story-stat {
+            text-align: center;
+        }
+        .story-stat .num {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 2.2rem;
+            color: var(--warm-gold);
+            display: block;
+        }
+        .story-stat .label {
+            font-size: 0.78rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-top: 0.2rem;
+        }
+
+        /* ========== PARTNERS ========== */
+        .partners {
+            padding: 5rem 0;
+            background: var(--cream);
+        }
+        .partners-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .partners-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 3rem;
+            align-items: center;
+            opacity: 0.5;
+        }
+        .partner-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            letter-spacing: 0.05em;
+            padding: 0.8rem 1.5rem;
+            border: 1px solid rgba(200, 149, 108, 0.2);
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+        .partner-logo:hover {
+            opacity: 1;
+            border-color: var(--warm-gold);
+            color: var(--charcoal);
+        }
+
+        /* ========== TESTIMONIALS ========== */
+        .testimonials {
+            padding: 7rem 0;
+            background: var(--warm-white);
+        }
+        .test-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .test-header .section-subtitle { margin: 0 auto; }
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+        .test-card {
+            background: white;
+            border-radius: 8px;
+            padding: 2.5rem 2rem;
+            border: 1px solid rgba(200, 149, 108, 0.1);
+            transition: all 0.3s ease;
+        }
+        .test-card:hover {
+            box-shadow: 0 15px 50px rgba(0,0,0,0.06);
+        }
+        .test-stars {
+            color: var(--warm-gold);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+        .test-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            line-height: 1.7;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+        }
+        .test-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .test-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--warm-gold), var(--burnt-orange));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+        .test-author-info .name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--charcoal);
+        }
+        .test-author-info .trip {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* ========== FAQ ========== */
+        .faq {
+            padding: 7rem 0;
+            background: var(--cream);
+        }
+        .faq-header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+        .faq-header .section-subtitle { margin: 0 auto; }
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            border-bottom: 1px solid rgba(200, 149, 108, 0.2);
+        }
+        .faq-question {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+            background: none;
+            border: none;
+            cursor: pointer;
+            text-align: left;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--charcoal);
+            transition: color 0.3s ease;
+        }
+        .faq-question:hover { color: var(--warm-gold); }
+        .faq-icon {
+            font-size: 1.4rem;
+            color: var(--warm-gold);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+            margin-left: 1rem;
+        }
+        .faq-item.active .faq-icon { transform: rotate(45deg); }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        .faq-answer-inner {
+            padding-bottom: 1.5rem;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: var(--text-muted);
+        }
+
+        /* ========== CTA / ENQUIRY ========== */
+        .enquiry {
+            padding: 7rem 0;
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .enquiry::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(200, 149, 108, 0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 50%, rgba(61, 107, 53, 0.06) 0%, transparent 50%);
+        }
+        .enquiry-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 5rem;
+            align-items: start;
+            position: relative;
+            z-index: 1;
+        }
+        .enquiry-text .section-title { color: var(--cream); }
+        .enquiry-text .section-subtitle { color: rgba(245, 239, 230, 0.6); }
+        .enquiry-text p {
+            color: rgba(245, 239, 230, 0.6);
+            line-height: 1.7;
+            margin-top: 1rem;
+        }
+        .enquiry-contact {
+            margin-top: 2.5rem;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.8rem 0;
+        }
+        .contact-item svg {
+            width: 20px;
+            height: 20px;
+            color: var(--warm-gold);
+        }
+        .contact-item a, .contact-item span {
+            color: rgba(245, 239, 230, 0.8);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+        .contact-item a:hover { color: var(--warm-gold); }
+
+        .enquiry-form {
+            background: rgba(245, 239, 230, 0.04);
+            border: 1px solid rgba(200, 149, 108, 0.15);
+            border-radius: 10px;
+            padding: 2.5rem;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        .form-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: rgba(245, 239, 230, 0.6);
+            margin-bottom: 0.5rem;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            background: rgba(245, 239, 230, 0.06);
+            border: 1px solid rgba(200, 149, 108, 0.2);
+            border-radius: 4px;
+            color: var(--cream);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.95rem;
+            transition: border-color 0.3s ease;
+            outline: none;
+        }
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(245, 239, 230, 0.3);
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--warm-gold);
+        }
+        .form-group select option {
+            background: var(--charcoal);
+            color: var(--cream);
+        }
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        .form-submit {
+            width: 100%;
+            padding: 1.1rem;
+            background: var(--warm-gold);
+            color: var(--charcoal);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .form-submit:hover {
+            background: var(--bright-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(200, 149, 108, 0.25);
+        }
+
+        /* ========== FOOTER ========== */
+        footer {
+            background: #141210;
+            padding: 4rem 0 2rem;
+            border-top: 1px solid rgba(200, 149, 108, 0.1);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        .footer-brand .nav-logo {
+            font-size: 1.4rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.7;
+            color: rgba(245, 239, 230, 0.5);
+            max-width: 320px;
+        }
+        .footer-col h4 {
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.8rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--warm-gold);
+            margin-bottom: 1.2rem;
+        }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 0.6rem; }
+        .footer-col ul a {
+            font-size: 0.9rem;
+            color: rgba(245, 239, 230, 0.5);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .footer-col ul a:hover { color: var(--warm-gold); }
+        .footer-bottom {
+            border-top: 1px solid rgba(200, 149, 108, 0.08);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .footer-bottom p {
+            font-size: 0.8rem;
+            color: rgba(245, 239, 230, 0.35);
+        }
+        .footer-socials {
+            display: flex;
+            gap: 1rem;
+        }
+        .footer-socials a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 1px solid rgba(200, 149, 108, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(245, 239, 230, 0.5);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: all 0.3s ease;
+        }
+        .footer-socials a:hover {
+            border-color: var(--warm-gold);
+            color: var(--warm-gold);
+            background: rgba(200, 149, 108, 0.08);
+        }
+
+        /* ========== SCROLL REVEAL ========== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 1024px) {
+            .story-grid { grid-template-columns: 1fr; gap: 3rem; }
+            .story-image { max-height: 500px; }
+            .enquiry-grid { grid-template-columns: 1fr; gap: 3rem; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hamburger { display: flex; }
+
+            /* Mobile menu overlay */
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                position: fixed;
+                inset: 0;
+                background: rgba(27, 27, 27, 0.98);
+                backdrop-filter: blur(20px);
+                justify-content: center;
+                align-items: center;
+                gap: 2rem;
+                z-index: 999;
+            }
+            .nav-links.open a { font-size: 1.2rem; }
+
+            .dest-grid {
+                grid-template-columns: 1fr;
+                grid-auto-rows: 250px;
+            }
+            .dest-card:nth-child(1),
+            .dest-card:nth-child(2),
+            .dest-card:nth-child(3),
+            .dest-card:nth-child(4),
+            .dest-card:nth-child(5) { grid-column: span 1; }
+
+            .pkg-grid { grid-template-columns: 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .story-stats { gap: 1.5rem; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-text">Dzimbahwe</div>
+        <div class="loader-sub">Loading your African adventure</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo">Dzimbahwe<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#enquiry" class="nav-cta">Enquire Now</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-tag">All-Inclusive Zimbabwe Holidays</div>
+            <h1>Discover the <em>Untamed</em><br>Heart of Africa</h1>
+            <p class="hero-desc">From the thundering Victoria Falls to the vast wilderness of Hwange, experience Zimbabwe as only a local can show you. Every meal, every transfer, every unforgettable moment — all taken care of.</p>
+            <div class="hero-buttons">
+                <a href="#packages" class="btn-primary">
+                    View Packages
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l7-7M5 5h7v7"/></svg>
+                </a>
+                <a href="#enquiry" class="btn-outline">Plan My Trip</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+        <div class="container">
+            <div class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>ATOL Protected Holidays</span>
+            </div>
+            <div class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0z"/></svg>
+                <span>100% All-Inclusive Packages</span>
+            </div>
+            <div class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <span>Local Guides & Expertise</span>
+            </div>
+            <div class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>5-Star TrustPilot Rated</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Why Zimbabwe -->
+    <section class="why-section" id="why">
+        <div class="container">
+            <div class="why-header reveal">
+                <span class="section-label">Why Zimbabwe</span>
+                <h2 class="section-title">Africa's Best-Kept Secret</h2>
+                <p class="section-subtitle">While millions flock to Kenya and South Africa, those in the know choose Zimbabwe for its raw beauty, genuine warmth, and unmatched value.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card reveal">
+                    <div class="why-icon">🌊</div>
+                    <h3>Victoria Falls</h3>
+                    <p>One of the Seven Natural Wonders of the World. The largest curtain of falling water on Earth — 1.7km wide, 108 metres high. Nothing prepares you for the sheer power and spray.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">🦁</div>
+                    <h3>World-Class Safaris</h3>
+                    <p>Hwange National Park alone hosts over 40,000 elephants. Mana Pools offers walking safaris with wild dogs. No fences, no crowds — just you and the wild.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">🍽️</div>
+                    <h3>Unforgettable Cuisine</h3>
+                    <p>From sadza ne nyama to biltong braais under the stars, Zimbabwean food tells our story. Add world-class lodge cuisine with locally sourced ingredients and fine wines.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">🤝</div>
+                    <h3>Warmest People</h3>
+                    <p>Zimbabweans are known across Africa for their friendliness and hospitality. Our culture of "ubuntu" means you won't just visit — you'll feel welcomed home.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">💰</div>
+                    <h3>Incredible Value</h3>
+                    <p>Pound for pound, Zimbabwe offers the best safari value in Southern Africa. Five-star lodges, private game drives, and gourmet dining at a fraction of East African prices.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">✈️</div>
+                    <h3>Easy to Reach</h3>
+                    <p>Direct flights from London to Harare or Vic Falls via Johannesburg, Addis Ababa, or Nairobi. We handle all internal transfers so you just sit back and enjoy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="dest-header reveal">
+                <div>
+                    <span class="section-label">Destinations</span>
+                    <h2 class="section-title">Where Will Your<br>Story Begin?</h2>
+                </div>
+                <p class="section-subtitle">Each destination offers a completely different flavour of Zimbabwe. We recommend combining at least two for the complete experience.</p>
+            </div>
+            <div class="dest-grid">
+                <div class="dest-card reveal">
+                    <div class="dest-bg" style="background-image: url('https://images.unsplash.com/photo-1568454537842-d933259bb258?w=1200&q=80')"></div>
+                    <div class="dest-overlay"></div>
+                    <div class="dest-info">
+                        <div class="dest-tag">Natural Wonder</div>
+                        <h3>Victoria Falls</h3>
+                        <p>Witness "The Smoke That Thunders" — bungee jumping, river rafting, helicopter flights, and sunset cruises on the Zambezi.</p>
+                    </div>
+                </div>
+                <div class="dest-card reveal">
+                    <div class="dest-bg" style="background-image: url('https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800&q=80')"></div>
+                    <div class="dest-overlay"></div>
+                    <div class="dest-info">
+                        <div class="dest-tag">Big Five Safari</div>
+                        <h3>Hwange National Park</h3>
+                        <p>Zimbabwe's largest game reserve. Massive elephant herds, lion prides, and over 400 bird species across 14,600 km².</p>
+                    </div>
+                </div>
+                <div class="dest-card reveal">
+                    <div class="dest-bg" style="background-image: url('https://images.unsplash.com/photo-1504618223053-559bdef9dd5a?w=800&q=80')"></div>
+                    <div class="dest-overlay"></div>
+                    <div class="dest-info">
+                        <div class="dest-tag">Walking Safari</div>
+                        <h3>Mana Pools</h3>
+                        <p>UNESCO World Heritage Site. Canoe safaris and walking with wild dogs along the Zambezi floodplains.</p>
+                    </div>
+                </div>
+                <div class="dest-card reveal">
+                    <div class="dest-bg" style="background-image: url('https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=800&q=80')"></div>
+                    <div class="dest-overlay"></div>
+                    <div class="dest-info">
+                        <div class="dest-tag">Water & Wilderness</div>
+                        <h3>Lake Kariba</h3>
+                        <p>One of the world's largest man-made lakes. Houseboating, tiger fishing, and spectacular sunsets over drowned forests.</p>
+                    </div>
+                </div>
+                <div class="dest-card reveal">
+                    <div class="dest-bg" style="background-image: url('https://images.unsplash.com/photo-1590160878560-4db5f5c93206?w=800&q=80')"></div>
+                    <div class="dest-overlay"></div>
+                    <div class="dest-info">
+                        <div class="dest-tag">Culture & History</div>
+                        <h3>Matobo Hills & Great Zimbabwe</h3>
+                        <p>Ancient rock art, balancing boulders, black and white rhino tracking, and the ruins of a medieval African kingdom.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences -->
+    <section class="experiences" id="experiences">
+        <div class="container">
+            <div class="exp-header reveal">
+                <span class="section-label">Experiences</span>
+                <h2 class="section-title">Moments That Define<br>a Lifetime</h2>
+                <p class="section-subtitle">Every experience is included in your package. No hidden extras, no surprises — just pure adventure.</p>
+            </div>
+            <div class="exp-grid">
+                <div class="exp-card reveal">
+                    <div class="exp-bg" style="background-image: url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80')"></div>
+                    <div class="exp-overlay"></div>
+                    <div class="exp-content">
+                        <div class="exp-tag">Adventure</div>
+                        <h3>Zambezi White Water Rafting</h3>
+                        <p>Grade 5 rapids through the Batoka Gorge — ranked among the world's best rafting experiences.</p>
+                        <span class="exp-price">Included in package →</span>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-bg" style="background-image: url('https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&q=80')"></div>
+                    <div class="exp-overlay"></div>
+                    <div class="exp-content">
+                        <div class="exp-tag">Adrenaline</div>
+                        <h3>Victoria Falls Bungee Jump</h3>
+                        <p>111 metres of freefall from the iconic bridge spanning the gorge between Zimbabwe and Zambia.</p>
+                        <span class="exp-price">Included in package →</span>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-bg" style="background-image: url('https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80')"></div>
+                    <div class="exp-overlay"></div>
+                    <div class="exp-content">
+                        <div class="exp-tag">Wildlife</div>
+                        <h3>Big Five Game Drives</h3>
+                        <p>Dawn and dusk drives with expert rangers in open 4x4 vehicles. Get within metres of elephants, lions, and more.</p>
+                        <span class="exp-price">Included in package →</span>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-bg" style="background-image: url('https://images.unsplash.com/photo-1504173010664-32509aeebb62?w=800&q=80')"></div>
+                    <div class="exp-overlay"></div>
+                    <div class="exp-content">
+                        <div class="exp-tag">Scenic</div>
+                        <h3>Helicopter Flight Over the Falls</h3>
+                        <p>The "Flight of Angels" — see the full majesty of Victoria Falls from above. An experience you'll never forget.</p>
+                        <span class="exp-price">Included in package →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="packages" id="packages">
+        <div class="container">
+            <div class="pkg-header reveal">
+                <span class="section-label">All-Inclusive Packages</span>
+                <h2 class="section-title">Your Dream Holiday,<br>One Simple Price</h2>
+                <p class="section-subtitle">Every package includes flights, accommodation, all meals, activities, transfers, and a dedicated local guide. You won't spend a penny on arrival.</p>
+            </div>
+            <div class="pkg-grid">
+                <!-- Package 1 -->
+                <div class="pkg-card reveal">
+                    <div class="pkg-duration">5 Nights · Victoria Falls</div>
+                    <h3>The Falls Explorer</h3>
+                    <p class="pkg-desc">Perfect for first-timers. Immerse yourself in the thunder and spray of Victoria Falls with a curated blend of adventure and relaxation.</p>
+                    <ul class="pkg-includes">
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Return flights from London (Heathrow/Gatwick)
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            5 nights at Ilala Lodge or equivalent (4-star)
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            All meals, house wines & local drinks
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Guided Falls tour, sunset cruise, & bridge tour
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Choice of rafting, bungee, or helicopter flight
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Airport transfers & travel insurance
+                        </li>
+                    </ul>
+                    <div class="pkg-price">
+                        <span class="from">From</span>
+                        <span class="amount">£2,495</span>
+                        <span class="per">per person</span>
+                    </div>
+                    <a href="#enquiry" class="pkg-btn">Enquire About This Package</a>
+                </div>
+
+                <!-- Package 2 (Featured) -->
+                <div class="pkg-card featured reveal">
+                    <div class="pkg-duration">9 Nights · Falls + Safari</div>
+                    <h3>The Grand Zimbabwe</h3>
+                    <p class="pkg-desc">Our signature experience. Combine the majesty of Victoria Falls with world-class game viewing in Hwange National Park.</p>
+                    <ul class="pkg-includes">
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Return flights from London (Heathrow/Gatwick)
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            4 nights Vic Falls + 5 nights Hwange safari lodge
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Full board with premium wines & spirits
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            All Vic Falls activities + helicopter flight
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Twice daily game drives & night safari
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Bush dinner under the stars
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            All transfers, internal flights & insurance
+                        </li>
+                    </ul>
+                    <div class="pkg-price">
+                        <span class="from">From</span>
+                        <span class="amount">£4,295</span>
+                        <span class="per">per person</span>
+                    </div>
+                    <a href="#enquiry" class="pkg-btn">Enquire About This Package</a>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="pkg-card reveal">
+                    <div class="pkg-duration">14 Nights · The Complete Journey</div>
+                    <h3>The Ultimate Zimbabwe</h3>
+                    <p class="pkg-desc">The definitive Zimbabwe experience. Victoria Falls, Hwange safari, Lake Kariba houseboat, and the mystical Matobo Hills.</p>
+                    <ul class="pkg-includes">
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Return flights from London + all internal flights
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            4 destinations: Vic Falls, Hwange, Kariba, Matobo
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Luxury lodges & exclusive houseboat stay
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            All meals, premium drinks & cultural experiences
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tiger fishing, rhino tracking & ancient rock art tour
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Private guide throughout entire trip
+                        </li>
+                        <li>
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            All transfers, visas assistance & insurance
+                        </li>
+                    </ul>
+                    <div class="pkg-price">
+                        <span class="from">From</span>
+                        <span class="amount">£6,995</span>
+                        <span class="per">per person</span>
+                    </div>
+                    <a href="#enquiry" class="pkg-btn">Enquire About This Package</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="story" id="story">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-image reveal">
+                    <div class="story-image-bg"></div>
+                    <div class="story-image-accent"></div>
+                </div>
+                <div class="story-text reveal">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">Born in the Spray of<br>Victoria Falls</h2>
+                    <p>I grew up in Victoria Falls — the sound of the Zambezi was my morning alarm. I watched elephants cross the road on my way to school. I learned to identify birds by their calls before I could read.</p>
+                    <p>When I moved to the UK, I realised that most British people have never experienced the real Zimbabwe — the warmth of our people, the taste of sadza cooked over an open fire, the feeling of spotting your first wild elephant.</p>
+                    <blockquote>"I didn't just want to sell holidays. I wanted to share my home with the world — exactly as I experienced it growing up."</blockquote>
+                    <p>That's why every Dzimbahwe trip is personally curated, working with the lodges, guides, and communities I've known my whole life. This isn't a corporate package — it's a personal invitation.</p>
+                    <div class="story-stats">
+                        <div class="story-stat">
+                            <span class="num">25+</span>
+                            <span class="label">Years Local<br>Knowledge</span>
+                        </div>
+                        <div class="story-stat">
+                            <span class="num">40+</span>
+                            <span class="label">Partner Lodges<br>& Operators</span>
+                        </div>
+                        <div class="story-stat">
+                            <span class="num">100%</span>
+                            <span class="label">All-Inclusive<br>Guarantee</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners">
+        <div class="container">
+            <div class="partners-header reveal">
+                <span class="section-label">Trusted Partners</span>
+                <h2 class="section-title" style="font-size: 1.8rem;">We Work With Zimbabwe's Finest</h2>
+            </div>
+            <div class="partners-grid reveal">
+                <div class="partner-logo">Wild Horizons</div>
+                <div class="partner-logo">Ilala Lodge</div>
+                <div class="partner-logo">African Bush Camps</div>
+                <div class="partner-logo">Shearwater Adventures</div>
+                <div class="partner-logo">Victoria Falls Safari Lodge</div>
+                <div class="partner-logo">Imvelo Safari Lodges</div>
+                <div class="partner-logo">Wilderness Safaris</div>
+                <div class="partner-logo">Bumi Hills</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="test-header reveal">
+                <span class="section-label">Guest Stories</span>
+                <h2 class="section-title">What Our Travellers Say</h2>
+                <p class="section-subtitle">Real stories from British travellers who trusted us with their African dream.</p>
+            </div>
+            <div class="test-grid">
+                <div class="test-card reveal">
+                    <div class="test-stars">★★★★★</div>
+                    <p class="test-quote">"We were nervous about Africa, honestly. But from the moment we landed, everything was seamless. The lodge was beyond anything we expected, and our guide James was extraordinary. We're already planning our return."</p>
+                    <div class="test-author">
+                        <div class="test-avatar">SR</div>
+                        <div class="test-author-info">
+                            <div class="name">Sarah & Richard</div>
+                            <div class="trip">The Grand Zimbabwe · Sept 2025</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="test-card reveal">
+                    <div class="test-stars">★★★★★</div>
+                    <p class="test-quote">"Best holiday of my life, no exaggeration. The fact that everything was included meant we could just live in the moment. Seeing elephants in Hwange at sunset with a G&T in hand — absolutely magical."</p>
+                    <div class="test-author">
+                        <div class="test-avatar">JT</div>
+                        <div class="test-author-info">
+                            <div class="name">James T.</div>
+                            <div class="trip">The Falls Explorer · Nov 2025</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="test-card reveal">
+                    <div class="test-stars">★★★★★</div>
+                    <p class="test-quote">"As a solo female traveller, safety was my concern. I shouldn't have worried — I felt looked after every single moment. The local knowledge made all the difference. This isn't a standard holiday company."</p>
+                    <div class="test-author">
+                        <div class="test-avatar">EP</div>
+                        <div class="test-author-info">
+                            <div class="name">Emma P.</div>
+                            <div class="trip">The Ultimate Zimbabwe · Jul 2025</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="faq-header reveal">
+                <span class="section-label">Common Questions</span>
+                <h2 class="section-title">Everything You Need to Know</h2>
+                <p class="section-subtitle">Planning a trip to Africa raises questions. Here are answers to the most common ones we hear from UK travellers.</p>
+            </div>
+            <div class="faq-list reveal">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Is Zimbabwe safe for tourists?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Absolutely. Zimbabwe is one of the safest countries in Southern Africa for tourists. The tourist areas of Victoria Falls, Hwange, and Lake Kariba are extremely well-managed. Our local partners have decades of experience ensuring guest safety, and our guides know the terrain intimately. The UK Foreign Office rates most tourist areas as safe for travel. You'll find Zimbabweans incredibly welcoming — tourism is a source of national pride.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        What does "all-inclusive" actually mean?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">We mean genuinely all-inclusive. Your package covers: return flights from London, all internal transfers and flights within Zimbabwe, accommodation at hand-picked lodges, all meals (breakfast, lunch, dinner), house wines and local drinks, all listed activities and excursions, park fees and conservation levies, dedicated local guides, and comprehensive travel insurance. The only things not included are personal shopping, premium imported spirits, and optional spa treatments.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Do I need a visa to visit Zimbabwe?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">British passport holders can obtain a visa on arrival at any Zimbabwean port of entry, or apply for an e-visa beforehand (which we recommend for a smoother arrival). A single-entry tourist visa costs approximately $30 USD. We also offer the KAZA UniVisa ($50 USD) which covers both Zimbabwe and Zambia — ideal if your trip includes a visit to the Zambian side of Victoria Falls. We handle all the paperwork and guidance for you.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        When is the best time to visit?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Zimbabwe is a year-round destination, but the experience varies by season. May to October (dry season) is the best for safari — animals congregate around water sources, making game viewing exceptional. The Falls are fullest from February to May after the rains. September and October offer the best combination of safari and Falls viewing. We'll advise you on the perfect timing based on your priorities.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        What about health precautions and vaccinations?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">We recommend consulting your GP or a travel clinic at least 6 weeks before departure. Typically recommended: malaria prophylaxis (the risk is low in dry season but precaution is wise), hepatitis A and B, typhoid, and ensuring your routine vaccinations are up to date. Yellow fever vaccination is only required if you're arriving from a yellow fever endemic country. Our pre-departure pack includes a complete health checklist tailored to your specific itinerary.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Can you accommodate dietary requirements?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Yes, our partner lodges are well-accustomed to catering for all dietary needs including vegetarian, vegan, gluten-free, halal, kosher, and allergy-specific requirements. Simply let us know when you enquire and we'll ensure every meal is perfect for you. Zimbabwean cuisine naturally features many plant-based dishes, so vegetarians and vegans will be pleasantly surprised by the variety.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enquiry Form -->
+    <section class="enquiry" id="enquiry">
+        <div class="container">
+            <div class="enquiry-grid">
+                <div class="enquiry-text reveal">
+                    <span class="section-label">Start Your Journey</span>
+                    <h2 class="section-title">Let's Plan Your<br>Zimbabwe Adventure</h2>
+                    <p class="section-subtitle">Tell us your dream trip and we'll craft a bespoke all-inclusive package just for you. No obligation, no pressure — just genuine excitement to share our home.</p>
+                    <p>We typically respond within 24 hours with a personalised itinerary and quote. Every trip is unique, so don't worry if your dream doesn't match our standard packages — we love creating custom experiences.</p>
+                    <div class="enquiry-contact">
+                        <div class="contact-item">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <a href="mailto:hello@dzimbahwe.co.uk">hello@dzimbahwe.co.uk</a>
+                        </div>
+                        <div class="contact-item">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+447000000000">+44 7XXX XXX XXX</a>
+                        </div>
+                        <div class="contact-item">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Newport, Wales, United Kingdom</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="enquiry-form reveal" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" placeholder="John" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" placeholder="Smith" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+44 7XXX XXX XXX">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Preferred Package</label>
+                            <select>
+                                <option value="">Select a package...</option>
+                                <option>The Falls Explorer (5 nights)</option>
+                                <option>The Grand Zimbabwe (9 nights)</option>
+                                <option>The Ultimate Zimbabwe (14 nights)</option>
+                                <option>Custom / Not Sure Yet</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Number of Travellers</label>
+                            <select>
+                                <option value="">How many people?</option>
+                                <option>1 (Solo Traveller)</option>
+                                <option>2 (Couple)</option>
+                                <option>3-4 (Small Group)</option>
+                                <option>5-8 (Group)</option>
+                                <option>9+ (Large Group)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Preferred Travel Dates</label>
+                            <input type="text" placeholder="e.g. June 2026, flexible">
+                        </div>
+                        <div class="form-group">
+                            <label>Budget Per Person (approx.)</label>
+                            <select>
+                                <option value="">Select range...</option>
+                                <option>£1,500 - £2,500</option>
+                                <option>£2,500 - £4,000</option>
+                                <option>£4,000 - £6,000</option>
+                                <option>£6,000+</option>
+                                <option>Flexible / Not Sure</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Tell Us About Your Dream Trip</label>
+                        <textarea placeholder="What are you most excited about? Any special occasions? Dietary requirements? We'd love to know..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">Send My Enquiry →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">Dzimbahwe<span>.</span></a>
+                    <p>Authentic, all-inclusive Zimbabwe holidays curated by a local, designed for British travellers. Experience Africa the way it's meant to be experienced.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#destinations">Victoria Falls</a></li>
+                        <li><a href="#destinations">Hwange National Park</a></li>
+                        <li><a href="#destinations">Mana Pools</a></li>
+                        <li><a href="#destinations">Lake Kariba</a></li>
+                        <li><a href="#destinations">Matobo Hills</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#testimonials">Guest Reviews</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <ul>
+                        <li><a href="mailto:hello@dzimbahwe.co.uk">hello@dzimbahwe.co.uk</a></li>
+                        <li><a href="tel:+447000000000">+44 7XXX XXX XXX</a></li>
+                        <li><a href="#">Newport, Wales, UK</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dzimbahwe Safaris Ltd. All rights reserved. Company registered in England & Wales.</p>
+                <div class="footer-socials">
+                    <a href="#" title="Instagram">IG</a>
+                    <a href="#" title="Facebook">FB</a>
+                    <a href="#" title="TikTok">TK</a>
+                    <a href="#" title="YouTube">YT</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Preloader
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('hidden');
+            }, 1500);
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('open');
+        }
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('open');
+            });
+        });
+
+        // Scroll reveal
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // FAQ toggle
+        function toggleFaq(button) {
+            const item = button.parentElement;
+            const answer = item.querySelector('.faq-answer');
+            const isActive = item.classList.contains('active');
+
+            // Close all
+            document.querySelectorAll('.faq-item').forEach(i => {
+                i.classList.remove('active');
+                i.querySelector('.faq-answer').style.maxHeight = '0';
+            });
+
+            // Open clicked if wasn't active
+            if (!isActive) {
+                item.classList.add('active');
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+            }
+        }
+
+        // Form submission handler
+        function handleSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('.form-submit');
+            const originalText = btn.textContent;
+            btn.textContent = '✓ Enquiry Sent Successfully!';
+            btn.style.background = '#3D6B35';
+            btn.style.color = '#fff';
+            setTimeout(() => {
+                btn.textContent = originalText;
+                btn.style.background = '';
+                btn.style.color = '';
+                e.target.reset();
+            }, 3000);
+        }
+
+        // Smooth parallax on scroll for hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero-bg');
+            if (hero && scrolled < window.innerHeight) {
+                hero.style.transform = `scale(${1.05 + scrolled * 0.0002}) translateY(${scrolled * 0.3}px)`;
+            }
+        });
+    </script>
+</body>
+</html>
